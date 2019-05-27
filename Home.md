@@ -19,10 +19,10 @@ $ git config --global user.name "名前"
 $ git config --global user.email "メールアドレス"
 ```
 # リポジトリの作成
-### GitHubからそのまま作成
+### GitHubからそのまま作成（リモートリポジトリ）
 GitHubからそのまま作成することができる  
 READMEも一緒に作成できる
-### ローカルから作成
+### ローカルから作成（ローカルリポジトリ）
 自分の場合は~/Documents/GitHub/以下に作成する  
 まずフォルダを作成
 ```
