@@ -23,7 +23,7 @@ $ git config --global user.email "メールアドレス"
 GitHubからそのまま作成することができます
 READMEも一緒に作成できます
 ### ローカルから作成
-自分の場合は~/Documents/GitHub/以下に作成する
+自分の場合は~/Documents/GitHub/以下に作成する  
 まずフォルダを作成
 ```
 $ mkdir git_practice
