@@ -18,4 +18,21 @@ $ git config --global --list
 $ git config --global user.name "名前"
 $ git config --global user.email "メールアドレス"
 ```
-
+# リポジトリの作成
+### GitHubからそのまま作成
+GitHubからそのまま作成することができます
+READMEも一緒に作成できます
+### ローカルから作成
+自分の場合は~/Documents/GitHub/以下に作成する
+まずフォルダを作成
+```
+$ mkdir git_practice
+```
+次に以下のいずれかのようにして「Gitのリポジトリを新たに作成」「既にあるリポジトリを再初期化」
+```
+$ cd git_practice
+$ git init
+```
+```
+$ git init git_practice
+```
