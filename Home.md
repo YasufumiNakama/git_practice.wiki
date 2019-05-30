@@ -59,5 +59,19 @@ https://qiita.com/TD3P/items/0510bee10bcfd88afeee
 $ cat hello.txt
 hello
 ```
-この状態は、ファイルは作成されたがリポジトリにはこのファイルは反映されていない状態  
+git statusコマンドでステータスを確認する  
+```
+$ git status
+On branch master
+
+No commits yet
+
+Untracked files:
+  (use "git add <file>..." to include in what will be committed)
+
+	hello.txt
+
+nothing added to commit but untracked files present (use "git add" to track)
+```
+この段階では、ファイルは作成されたがリポジトリにはこのファイルは反映されていない    
 よってまずこの編集（今回はhello.txt）をリポジトリに含めて管理するためのコマンドを実行する  
