@@ -46,3 +46,18 @@ Initialized empty Git repository in /Users/nakamayasufumi/Documents/GitHub/git_p
 $ ls -a
 .	..	.git
 ```
+# ファイルを作成し、コミットする  
+### viエディタを使ってファイルを作成  
+viエディタを使ってファイルを作成する   
+```
+$ vi hello.txt
+```
+viコマンド（vimコマンド）については以下を参照  
+https://qiita.com/TD3P/items/0510bee10bcfd88afeee  
+ファイルを編集したらcatコマンドで確認する  
+```
+$ cat hello.txt
+hello
+```
+この状態は、ファイルは作成されたがリポジトリにはこのファイルは反映されていない状態  
+よってまずこの編集（今回はhello.txt）をリポジトリに含めて管理するためのコマンドを実行する  
