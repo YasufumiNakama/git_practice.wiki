@@ -8,7 +8,7 @@ gitが入っていない場合以下のコマンドでインストール
 ```
 $ brew install git
 ```
-### gitの初期設定
+### gitの設定
 以下のコマンドで設定を確認
 ```
 $ git config --global --list
@@ -32,9 +32,11 @@ $ mkdir git_practice
 ```
 $ cd git_practice
 $ git init
+Initialized empty Git repository in /Users/nakamayasufumi/Documents/GitHub/git_practice/.git/
 ```
 ```
 $ git init git_practice
+Initialized empty Git repository in /Users/nakamayasufumi/Documents/GitHub/git_practice/.git/
 ```
 このコマンドが実行されると「.git」と名付けられたサブディレクトリが作成される  
 そして、その中にobjects、refs/heads、refs/tagsとテンプレート・ファイルが置かれる   
@@ -42,4 +44,5 @@ $ git init git_practice
 ちなみに、隠しファイルは以下のように「ls」に「-a」オプションで確認することができる  
 ```
 $ ls -a
+.	..	.git
 ```
