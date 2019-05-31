@@ -75,3 +75,15 @@ nothing added to commit but untracked files present (use "git add" to track)
 ```
 この段階では、ファイルは作成されたがリポジトリにはこのファイルは反映されていない    
 よってまずこの編集（今回はhello.txt）をリポジトリに含めて管理するためのコマンドを実行する  
+```
+$ git add hello.txt 
+$ git status
+On branch master
+
+No commits yet
+
+Changes to be committed:
+  (use "git rm --cached <file>..." to unstage)
+
+	new file:   hello.txt
+```
