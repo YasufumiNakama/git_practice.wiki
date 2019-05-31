@@ -38,10 +38,10 @@ Initialized empty Git repository in /Users/nakamayasufumi/Documents/GitHub/git_p
 $ git init git_practice
 Initialized empty Git repository in /Users/nakamayasufumi/Documents/GitHub/git_practice/.git/
 ```
-このコマンドが実行されると「.git」と名付けられたサブディレクトリが作成される  
+このコマンドが実行されると.gitと名付けられたサブディレクトリが作成される  
 そして、その中にobjects、refs/heads、refs/tagsとテンプレート・ファイルが置かれる   
 このコマンドは同じリポジトリに対して再度実行されても安全で、上書きされることはない  
-ちなみに、隠しファイルは以下のように「ls」に「-a」オプションで確認することができる  
+ちなみに、隠しファイルは以下のようにlsに-aオプションで確認することができる  
 ```
 $ ls -a
 .	..	.git
@@ -73,8 +73,8 @@ Untracked files:
 
 nothing added to commit but untracked files present (use "git add" to track)
 ```
-この段階では、ファイルは作成されたがリポジトリにはこのファイルは反映されていない    
-よってまずこの編集（今回はhello.txt）をリポジトリに含めて管理するためのコマンドを実行する  
+この段階では、ファイルは作成されたがローカルリポジトリにはこのファイルは反映されていない    
+よってまずこの編集（今回はhello.txt）をローカルリポジトリに含めて管理するためのコマンドを実行する  
 ```
 $ git add hello.txt 
 $ git status
@@ -86,4 +86,10 @@ Changes to be committed:
   (use "git rm --cached <file>..." to unstage)
 
 	new file:   hello.txt
+```
+hello.txtが管理対象となったことがわかる  
+ちなみにメッセージに書いてあるように管理対象から外す時は以下のコマンドを実行すれば良い  
+--cachedオプションつけないと、ファイルごと削除しちゃうので注意  
+```
+git rm --cached <file>...
 ```
