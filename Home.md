@@ -18,11 +18,8 @@ $ git config --global --list
 $ git config --global user.name "名前"
 $ git config --global user.email "メールアドレス"
 ```
-# リポジトリの作成
-### GitHubからそのまま作成（リモートリポジトリ）
-GitHubからそのまま作成することができる  
-READMEも一緒に作成できる
-### ローカルから作成（ローカルリポジトリ）
+# リポジトリの作成  
+### ローカルリポジトリの作成  
 自分の場合は~/Documents/GitHub/以下に作成する  
 まずフォルダを作成
 ```
@@ -112,3 +109,14 @@ Date:   Fri Jun 7 14:16:18 2019 +0900
 
     initial commit
 ```
+ちなみにこの時点でのステータスは以下の通り  
+```
+$ git status
+On branch master
+nothing to commit, working tree clean
+```
+以上は自分のPCの中での操作になります（ローカルレポジトリ）  
+そこでサーバー上のリポジトリに自分のPCで作成したデータを保存します（リモートリポジトリ）  
+### リモートリポジトリの作成  
+GitHubからそのまま作成することができる    
+READMEも一緒に作成できる  
