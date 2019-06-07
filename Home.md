@@ -160,3 +160,28 @@ hint: See the 'Note about fast-forwards' in 'git push --help' for details.
 リモートリポジトリを作成するときにREADME.mdも作成してそれをローカルリポジトリに反映していなかったので  
 the remote contains work that you do not have locally  
 と怒られています  
+同じような方がいらっしゃいますね  
+https://qiita.com/takanatsu/items/fc89de9bd11148da1438  
+以下のコマンドでリモートリポジトリの変更履歴をローカルリポジトリに反映させましょう  
+ちなみにエラーメッセージにあるようにgit pullを使っても拒否されてしまいます  
+```
+$ git pull origin master
+warning: no common commits
+remote: Enumerating objects: 3, done.
+remote: Counting objects: 100% (3/3), done.
+remote: Total 3 (delta 0), reused 0 (delta 0), pack-reused 0
+Unpacking objects: 100% (3/3), done.
+From https://github.com/YasufumiNakama/git_practice
+ * branch            master     -> FETCH_HEAD
+ * [new branch]      master     -> origin/master
+fatal: refusing to merge unrelated histories
+```
+なので以下のように--allow-unrelated-historiesを使うようにします  
+pullはfetchとmergeを組み合わせたコマンド（https://qiita.com/osamu1203/items/cb94ef9da02e1ec3e921）なので、--allow-unrelated-historiesを使うためにpullをfetchとmergeに分けて実行しましょう  
+```
+$ git fetch
+$ git merge --allow-unrelated-histories origin/master
+$ ls
+README.md	hello.txt
+```
+リモートリポジトリにあったREADME.mdが無事ローカルリポジトリに反映されました  
