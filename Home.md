@@ -48,7 +48,7 @@ $ ls -a
 ```
 # ファイルを作成し、コミットする  
 ### viエディタを使ってファイルを作成  
-viエディタを使ってファイルを作成する   
+ここでは例としてviエディタを使ってファイルを作成する   
 ```
 $ vi hello.txt
 ```
@@ -93,4 +93,13 @@ hello.txtが管理対象となったことがわかる
 ```
 $ git rm --cached <file>...
 rm <file>...
+```
+管理対象となったファイルは以下のコマンドでコミットできます  
+-mオプションでコミットメッセージを残すことができます  
+何の変更を行ったかわかるようにコミットメッセージは必ず残すようにします  
+```
+$ git commit -m "initial commit"
+[master (root-commit) 1d60ab4] initial commit
+ 1 file changed, 1 insertion(+)
+ create mode 100644 hello.txt
 ```
