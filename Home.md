@@ -185,7 +185,7 @@ $ ls
 README.md	hello.txt
 ```
 リモートリポジトリにあったREADME.mdが無事ローカルリポジトリに反映されました  
-ということであらためて
+ということであらためてローカルリポジトリの変更をリモートリポジトリに反映しましょう    
 ```
 $ git add .
 $ git status
@@ -202,13 +202,13 @@ $ git commit -m "initial commit"
 $ git log
 commit 339f921e3b0f78d3d47e466c7c9c9eda138aa749 (HEAD -> master)
 Merge: 1d60ab4 d038059
-Author: YasufumiNakama <nakama.yasufumi@keio.jp>
+Author: YasufumiNakama <mail adress>
 Date:   Fri Jun 7 22:07:15 2019 +0900
 
     initial commit
 
 commit 1d60ab49c22423056ad316dbdb00c520c53487d0
-Author: YasufumiNakama <nakama.yasufumi@keio.jp>
+Author: YasufumiNakama <mail adress>
 Date:   Fri Jun 7 14:16:18 2019 +0900
 
     initial commit
