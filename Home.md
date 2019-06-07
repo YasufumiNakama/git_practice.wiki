@@ -18,11 +18,14 @@ $ git config --global --list
 $ git config --global user.name "名前"
 $ git config --global user.email "メールアドレス"
 ```
-# リポジトリの作成  
+# リポジトリの作成 
+リポジトリなどの概念は以下のURLからあらかじめ確認しておきましょう  
+https://qiita.com/kyoyyy/items/161b6905f45bee2efe21   
 ### リモートリポジトリの作成  
 GitHubからそのまま作成することができる    
 READMEも一緒に作成できる  
 ### ローカルリポジトリ（のもと）の作成  
+ローカルリポジトリ（のもと）の作成というタイトルだが要は作業ディレクトリの作成  
 自分の場合は~/Documents/GitHub/以下に作成する  
 まずフォルダを作成
 ```
