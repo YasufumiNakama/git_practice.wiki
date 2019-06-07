@@ -103,3 +103,12 @@ $ git commit -m "initial commit"
  1 file changed, 1 insertion(+)
  create mode 100644 hello.txt
 ```
+以下のコマンドでログを確認できます  
+```
+$ git log
+commit 1d60ab49c22423056ad316dbdb00c520c53487d0 (HEAD -> master)
+Author: YasufumiNakama <mail adress>
+Date:   Fri Jun 7 14:16:18 2019 +0900
+
+    initial commit
+```
