@@ -18,6 +18,11 @@ $ git config --global --list
 $ git config --global user.name "名前"
 $ git config --global user.email "メールアドレス"
 ```
+## gitのhelp
+gitのコマンドでわからないことがあった場合以下のコマンドで確認可能  
+```
+$ git help <command>
+```
 # リポジトリの作成 
 リポジトリなどの概念は以下のURLからあらかじめ確認しておきましょう  
 https://qiita.com/kyoyyy/items/161b6905f45bee2efe21   
