@@ -19,6 +19,9 @@ $ git config --global user.name "名前"
 $ git config --global user.email "メールアドレス"
 ```
 # リポジトリの作成  
+### リモートリポジトリの作成  
+GitHubからそのまま作成することができる    
+READMEも一緒に作成できる  
 ### ローカルリポジトリの作成  
 自分の場合は~/Documents/GitHub/以下に作成する  
 まずフォルダを作成
@@ -43,8 +46,8 @@ Initialized empty Git repository in /Users/nakamayasufumi/Documents/GitHub/git_p
 $ ls -a
 .	..	.git
 ```
-# ファイルを作成し、コミットする  
-### viエディタを使ってファイルを作成  
+# Commit  
+### ファイルを作成し、コミットする   
 ここでは例としてviエディタを使ってファイルを作成する   
 ```
 $ vi hello.txt
@@ -115,8 +118,6 @@ $ git status
 On branch master
 nothing to commit, working tree clean
 ```
-以上は自分のPCの中での操作になります（ローカルレポジトリ）  
-そこでサーバー上のリポジトリに自分のPCで作成したデータを保存します（リモートリポジトリ）  
-### リモートリポジトリの作成  
-GitHubからそのまま作成することができる    
-READMEも一緒に作成できる  
+以上は自分のPCの中（ローカルレポジトリ）での操作になります  
+そこでサーバー上のリポジトリ（リモートリポジトリ）に自分のPC（ローカルレポジトリ）で作成したデータを保存します  
+# Push  
