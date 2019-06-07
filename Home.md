@@ -1,5 +1,5 @@
 # gitまわりの確認
-### gitが入っているか
+## gitが入っているか
 以下のコマンドでバージョンチェック
 ```
 $ git --version
@@ -8,7 +8,7 @@ gitが入っていない場合以下のコマンドでインストール
 ```
 $ brew install git
 ```
-### gitの設定
+## gitの設定
 以下のコマンドで設定を確認
 ```
 $ git config --global --list
@@ -21,11 +21,11 @@ $ git config --global user.email "メールアドレス"
 # リポジトリの作成 
 リポジトリなどの概念は以下のURLからあらかじめ確認しておきましょう  
 https://qiita.com/kyoyyy/items/161b6905f45bee2efe21   
-### リモートリポジトリの作成  
+## リモートリポジトリの作成  
 GitHubからそのまま作成することができる    
 READMEも一緒に作成できる  
-### ローカルリポジトリ（のもと）の作成  
-ローカルリポジトリ（のもと）の作成というタイトルだが要は作業ディレクトリの作成  
+## ローカルリポジトリの作成  
+### 作業ディレクトリの作成   
 自分の場合は~/Documents/GitHub/以下に作成する  
 まずフォルダを作成
 ```
@@ -49,8 +49,7 @@ Initialized empty Git repository in /Users/nakamayasufumi/Documents/GitHub/git_p
 $ ls -a
 .	..	.git
 ```
-# Commit  
-### ファイルを作成し、コミットする   
+### ファイルの作成     
 ここでは例としてviエディタを使ってファイルを作成する   
 ```
 $ vi hello.txt
@@ -62,6 +61,7 @@ https://qiita.com/TD3P/items/0510bee10bcfd88afeee
 $ cat hello.txt
 hello
 ```
+### Add（ステージング） 
 git statusコマンドでステータスを確認する  
 ```
 $ git status
@@ -77,7 +77,7 @@ Untracked files:
 nothing added to commit but untracked files present (use "git add" to track)
 ```
 この段階では、ファイルは作成されたがローカルリポジトリでこのファイルはUntrackedの状態    
-よってまずこの編集（今回はhello.txt）をローカルリポジトリに含めて管理するためのコマンドを実行する  
+よってまずこの編集（今回はhello.txt）をローカルリポジトリに含めて管理する（ステージング）ためのコマンドを実行する  
 ```
 $ git add hello.txt 
 $ git status
@@ -91,12 +91,13 @@ Changes to be committed:
 	new file:   hello.txt
 ```
 hello.txtが管理対象となったことがわかる  
-ちなみにメッセージに書いてあるように管理対象から外す時は以下のコマンドを実行すれば良い  
+ちなみにメッセージに書いてあるように管理対象から外す（unstage）には以下のコマンドを実行すれば良い  
 --cachedオプションをつけないと、ファイルごと削除してしまうので注意  
 ```
 $ git rm --cached <file>...
 rm <file>...
 ```
+### Commit  
 管理対象となったファイルは以下のコマンドでコミットできます  
 -mオプションでコミットメッセージを残すことができます  
 何の変更を行ったかわかるようにコミットメッセージは必ず残すようにします  
