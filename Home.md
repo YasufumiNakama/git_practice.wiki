@@ -122,6 +122,18 @@ $ git status
 On branch master
 nothing to commit, working tree clean
 ```
-以上は自分のPCの中（ローカルレポジトリ）での操作になります  
-そこでサーバー上のリポジトリ（リモートリポジトリ）に自分のPC（ローカルレポジトリ）で作成したデータを保存します  
-# Push  
+以上は自分のPCの中（ローカルリポジトリ）での操作になります  
+そこでサーバー上のリポジトリ（リモートリポジトリ）に自分のPC（ローカルリポジトリ）で作成したデータを保存します  
+# ローカルリポジトリをリモートリポジトリに反映  
+## リモートリポジトリの指定  
+作業ディレクトリから反映先のリモートリポジトリを以下のコマンドのようにして指定します  
+```
+$ git remote add origin https://github.com/YasufumiNakama/git_practice.git
+```
+以下のコマンドで反映先のリモートリポジトリを確認できます  
+```
+$ git remote -v
+origin	https://github.com/YasufumiNakama/git_practice.git (fetch)
+origin	https://github.com/YasufumiNakama/git_practice.git (push)
+```
+## Push 
