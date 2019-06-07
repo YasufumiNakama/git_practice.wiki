@@ -143,3 +143,20 @@ origin	https://github.com/YasufumiNakama/git_practice.git (fetch)
 origin	https://github.com/YasufumiNakama/git_practice.git (push)
 ```
 ## Push 
+ローカルリポジトリの変更をリモートリポジトリに反映させます  
+以下のコマンドでoriginのmasterブランチにコミットの内容を反映できます  
+```
+$ git push origin master
+To https://github.com/YasufumiNakama/git_practice.git
+ ! [rejected]        master -> master (fetch first)
+error: failed to push some refs to 'https://github.com/YasufumiNakama/git_practice.git'
+hint: Updates were rejected because the remote contains work that you do
+hint: not have locally. This is usually caused by another repository pushing
+hint: to the same ref. You may want to first integrate the remote changes
+hint: (e.g., 'git pull ...') before pushing again.
+hint: See the 'Note about fast-forwards' in 'git push --help' for details.
+```
+できませんでした  
+リモートリポジトリを作成するときにREADME.mdも作成してそれをローカルリポジトリに反映していなかったので  
+the remote contains work that you do not have locally  
+と怒られています  
