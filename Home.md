@@ -127,6 +127,7 @@ nothing to commit, working tree clean
 # ローカルリポジトリをリモートリポジトリに反映  
 ## リモートリポジトリの指定  
 作業ディレクトリから反映先のリモートリポジトリを以下のコマンドのようにして指定します  
+下記はoriginという名前で登録しています  
 ```
 $ git remote add origin https://github.com/YasufumiNakama/git_practice.git
 ```
