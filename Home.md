@@ -73,7 +73,7 @@ Untracked files:
 
 nothing added to commit but untracked files present (use "git add" to track)
 ```
-この段階では、ファイルは作成されたがローカルリポジトリにはこのファイルは反映されていない    
+この段階では、ファイルは作成されたがローカルリポジトリでこのファイルはUntrackedの状態    
 よってまずこの編集（今回はhello.txt）をローカルリポジトリに含めて管理するためのコマンドを実行する  
 ```
 $ git add hello.txt 
