@@ -177,7 +177,7 @@ From https://github.com/YasufumiNakama/git_practice
 fatal: refusing to merge unrelated histories
 ```
 なので以下のように--allow-unrelated-historiesを使うようにします  
-pullはfetchとmergeを組み合わせたコマンド（https://qiita.com/osamu1203/items/cb94ef9da02e1ec3e921）なので、--allow-unrelated-historiesを使うためにpullをfetchとmergeに分けて実行しましょう  
+pullはfetchとmergeを組み合わせたコマンドなので、--allow-unrelated-historiesを使うためにpullをfetchとmergeに分けて実行しましょう  
 ```
 $ git fetch
 $ git merge --allow-unrelated-histories origin/master
@@ -185,3 +185,47 @@ $ ls
 README.md	hello.txt
 ```
 リモートリポジトリにあったREADME.mdが無事ローカルリポジトリに反映されました  
+ということであらためて
+```
+$ git add .
+$ git status
+On branch master
+All conflicts fixed but you are still merging.
+  (use "git commit" to conclude merge)
+
+Changes to be committed:
+
+	new file:   README.md
+
+$ git commit -m "initial commit"
+[master 339f921] initial commit
+$ git log
+commit 339f921e3b0f78d3d47e466c7c9c9eda138aa749 (HEAD -> master)
+Merge: 1d60ab4 d038059
+Author: YasufumiNakama <nakama.yasufumi@keio.jp>
+Date:   Fri Jun 7 22:07:15 2019 +0900
+
+    initial commit
+
+commit 1d60ab49c22423056ad316dbdb00c520c53487d0
+Author: YasufumiNakama <nakama.yasufumi@keio.jp>
+Date:   Fri Jun 7 14:16:18 2019 +0900
+
+    initial commit
+
+commit d038059b129eb1243da047f54f0db894addeb295 (origin/master)
+Author: Yasufumi Nakama <40639636+YasufumiNakama@users.noreply.github.com>
+Date:   Fri May 10 11:24:07 2019 +0900
+
+    Initial commit
+
+$ git push origin master
+Enumerating objects: 6, done.
+Counting objects: 100% (6/6), done.
+Delta compression using up to 8 threads
+Compressing objects: 100% (3/3), done.
+Writing objects: 100% (5/5), 495 bytes | 247.00 KiB/s, done.
+Total 5 (delta 0), reused 0 (delta 0)
+To https://github.com/YasufumiNakama/git_practice.git
+   d038059..339f921  master -> master
+```
